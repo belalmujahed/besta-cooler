@@ -1,0 +1,40 @@
+﻿Item #,Designator,Qty,Manufacturer,Mfg Part #,Description / Value,Package/Footprint,Type,LCSC # (alternate source)
+1,C1,1,KNSCHA,RVT47UF35V67RV0039,"47uF 35V | -55℃~+105℃ 2000hrs@105℃ 35V 47uF 5.4mm 50mA@120Hz 6.3mm ±20% SMD,D6.3xL5.4mm Aluminum Electrolytic Capacitors - SMD",CP_Elec_6.3x5.4,SMD,C2836440
+2,"C2,C5,C9,C12,C13",5,YAGEO,CC0603KRX7R9BB104,100nF | 100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT,C_0603_1608Metric,SMD,C14663
+3,"C3,C4,C8,C11",4,Samsung Electro Mechanics,CL21A106KAYNNNE,10uF 25V | 10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT,C_0805_2012Metric,SMD,C15850
+4,"C6,C7",2,Samsung Electro Mechanics,CL21A226MAQNNNE,22uF | 22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT,C_0805_2012Metric,SMD,C45783
+5,C10,1,Samsung Electro Mechanics,CL10A105KB8NNNC,1uF | 1uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT,C_0603_1608Metric,SMD,C15849
+6,D1,1,hongjiacheng,SMAJ15A,SMAJ15A,D_SMA,SMD,C19077535
+7,D2,1,MDD Microdiode Semiconductor,SS14,SS14 | -55℃~+150℃ 1A 25A 300uA@40V 40V 550mV@1A Independent SMA(DO-214AC) Schottky Diodes,D_SMA,SMD,C2480
+8,D3,1,Hubei KENTO Elec,KT-0603B,Blue STATUS | 100mW 120° 175mcd 3.1V 460nm~475nm 469nm 5mA Blue Discrete Diode Water Clear 0603 LED Indication - Discrete,LED_0603_1608Metric,SMD,C2288
+9,D4,1,Hubei KENTO Elec,KT-0603R,Red PWR | -40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603,LED_0603_1608Metric,SMD,C2286
+10,D5,1,MDD Microdiode Semiconductor,ESD5Z3.3C,ESD5Z3.3C | -40℃~+150℃ 1 12V 16.5pF 1uA 3.3V 3.6V 5A 60W ESD IEC 61000-4-2、IEC 61000-4-4 SOD-523 ESD and Surge Protection (TVS/ESD),D_SOD-523,SMD,C502551
+11,F1,1,BHFUSE,BSMD1812-200-30V,2A hold | -40℃~+85℃ 1.5mm 100mΩ 1W 20mΩ 2A 3.41mm 30V 4.73mm 40A 4A 1812 Resettable Fuses,Fuse_1812_4532Metric,SMD,C960026
+12,J1,1,CUI,PJ-102AH,12V PJ-102AH | -25℃~+85℃ 11mm 14.4mm 24V 2mm 5A 6.5mm 9mm DC Power Jack Right Angle Plugin DC Power Connectors,BarrelJack_CUI_PJ-102AH_Horizontal,THT,C3096093
+13,J2,1,HCTL,HC-2510-4AW,"FAN1 | -25℃~+85℃ 1 10.16mm 1x4P 2.54mm 250V 4 4A 4P 5.8mm Brass PA66 Right Angle Tin UL94V-0 Push-Pull,P=2.54mm Wire To Board C",HC-2510-4AW_1x04_P2.54mm_Horizontal,THT,C2982043
+14,J3,1,HCTL,HC-2510-4AW,"FAN2 | -25℃~+85℃ 1 10.16mm 1x4P 2.54mm 250V 4 4A 4P 5.8mm Brass PA66 Right Angle Tin UL94V-0 Push-Pull,P=2.54mm Wire To Board C",HC-2510-4AW_1x04_P2.54mm_Horizontal,THT,C2982043
+15,J4,1,JST,S3B-XH-A(LF)(SN),"TEMP_INTAKE | -25℃~+85℃ 1 11.5mm 1x3P 2.5mm 250V 3 3A 3P 6.1mm 9.9mm Brass K Pin PA66 Right Angle Tin UL94V-0 White XH 弯插,P=2.5mm Wire",JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal,THT,C157928
+16,J5,1,JST,S3B-XH-A(LF)(SN),"TEMP_EXHAUST | -25℃~+85℃ 1 11.5mm 1x3P 2.5mm 250V 3 3A 3P 6.1mm 9.9mm Brass K Pin PA66 Right Angle Tin UL94V-0 White XH 弯插,P=2.5mm Wire",JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal,THT,C157928
+17,J6,1,JST,S3B-XH-A(LF)(SN),"TEMP_AMBIENT | -25℃~+85℃ 1 11.5mm 1x3P 2.5mm 250V 3 3A 3P 6.1mm 9.9mm Brass K Pin PA66 Right Angle Tin UL94V-0 White XH 弯插,P=2.5mm Wire",JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal,THT,C157928
+18,J7,1,JST,S2B-XH-A(LF)(SN),"DOOR_REED | -25℃~+85℃ 1 11.5mm 1x2P 2 2.5mm 250V 2P 3A 6.1mm 7.4mm Brass K Pin PA66 Right Angle Tin UL94V-0 White XH 弯插,P=2.5mm Wire",JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,THT,C157931
+19,J8,1,Korean Hroparts Elec,TYPE-C-31-M-12,"USB-C | -30℃~+80℃ 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors",USB_C_Receptacle_HRO_TYPE-C-31-M-12,SMD,C165948
+20,J9,1,JST,S2P-VH(LF)(SN),"LED1 compartment (VH) | -25℃~+85℃ 1 10A 13.9mm 1x2P 2 250V 2P 3.96mm 7.86mm Brass PA66 Right Angle Tin UL94V-0 VH White 弯插,P=3.96mm Wire To Boar",JST_VH_S2P-VH_1x02_P3.96mm_Horizontal,THT,C160355
+21,J10,1,JST,S2P-VH(LF)(SN),"LED2 backlight (VH) | -25℃~+85℃ 1 10A 13.9mm 1x2P 2 250V 2P 3.96mm 7.86mm Brass PA66 Right Angle Tin UL94V-0 VH White 弯插,P=3.96mm Wire To Boar",JST_VH_S2P-VH_1x02_P3.96mm_Horizontal,THT,C160355
+22,J11,1,JST,S2B-XH-A(LF)(SN),"CONSOLE_VBUS | -25℃~+85℃ 1 11.5mm 1x2P 2 2.5mm 250V 2P 3A 6.1mm 7.4mm Brass K Pin PA66 Right Angle Tin UL94V-0 White XH 弯插,P=2.5mm Wire",JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,THT,C157931
+23,L1,1,Sunlord,SWPA5040S4R7NT,"4.7uH 3A | 3.9A 30mΩ 3A 4.7uH ±30% SMD,5x5mm Power Inductors",L_Sunlord_SWPA5040S,SMD,C305174
+24,"Q1,Q2",2,Alpha Omega Semicon,AO3401A,AO3401A | 1 P-Channel 14nC@10V 30V 47mΩ@10V、60mΩ@4.5V、85mΩ@2.5V 4A 55pF 645pF 80pF 900mV SOT-23 MOSFETs,SOT-23,SMD,C15127
+25,Q3-Q5,3,Jiangsu Changjing Electronics Technology Co Ltd,2N7002,2N7002 | 1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V SOT-23 MOSFETs,SOT-23,SMD,C8545
+26,"Q6,Q7",2,Alpha Omega Semicon,AO3400A,AO3400A | -55℃~+150℃ 1 N-channel 1.45V 1.4W 30V 48mΩ@2.5V 5.7A 50pF 630pF 75pF 7nC@10V N-Channel SOT-23 MOSFETs,SOT-23,SMD,C20917
+27,"R1,R4-R6,R9-R13,R15,R16,R19",12,UNI ROYAL Uniroyal Elec,0603WAF1002T5E,10k | -55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount,R_0603_1608Metric,SMD,C25804
+28,"R2,R3",2,UNI ROYAL Uniroyal Elec,0603WAF5101T5E,5.1k | -55℃~+155℃ 100mW 5.1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount,R_0603_1608Metric,SMD,C23186
+29,R7,1,UNI ROYAL Uniroyal Elec,0603WAF2200T5E,220 | -55℃~+155℃ 100mW 220Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount,R_0603_1608Metric,SMD,C22962
+30,"R8,R14,R17,R20",4,UNI ROYAL Uniroyal Elec,0603WAF1001T5E,1k | -55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount,R_0603_1608Metric,SMD,C21190
+31,R18,1,UNI ROYAL Uniroyal Elec,0603WAF4701T5E,4.7k | -55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount,R_0603_1608Metric,SMD,C23162
+32,R21-R23,3,UNI ROYAL Uniroyal Elec,0603WAF1003T5E,100k | -55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount,R_0603_1608Metric,SMD,C25803
+33,R24,1,YAGEO,RC0603FR-0768KL,68k | -55℃~+155℃ 100mW 68kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount,R_0603_1608Metric,SMD,C114633
+34,SW1,1,XKB Connection,TS-1187A-B-A-B,"BOOT | -30℃~+85℃ 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracke",SW_Push_1P1T_XKB_TS-1187A,SMD,C318884
+35,SW2,1,XKB Connection,TS-1187A-B-A-B,"RESET | -30℃~+85℃ 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracke",SW_Push_1P1T_XKB_TS-1187A,SMD,C318884
+36,U1,1,Espressif Systems,ESP32-C3-WROOM-02-N4,ESP32-C3-WROOM-02-N4 | -105dBm -40℃~+85℃ 2.4GHz 20.5dBm 345mA 3V~3.6V 82mA Bluetooth5.0 ESP32-C3 Chip Integrated Bluetooth function、Support USB,ESP32-C3-WROOM-02,SMD,C2934560
+37,U2,1,Diodes Incorporated,AP63203WU-7,AP63203WU-7 | -40℃~+85℃@(TA) 1 1.1MHz 22uA 2A 3.3V 3.8V~32V Buck Built-in Fixed Overcurrent Protection、Light load efficient mode、Cycle,TSOT-23-6,SMD,C780769
+38,U3,1,STMicroelectronics,USBLC6-2SC6,USBLC6-2SC6 | -40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD),SOT-23-6,SMD,C7519
+39,ZD1,1,hongjiacheng,BZT52C10,BZT52C10,D_SOD-123,SMD,C19077408
