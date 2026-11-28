@@ -105,7 +105,7 @@ This meets the "full speed on boot / fault" rule in hardware, before any firmwar
 ## BOM
 See `pcb/out/bom-jlc.csv` (generated from the schematic; every LCSC number was checked against a 2026-11-25 JLCPCB catalog snapshot). Open items:
 - **J1** is the CUI **PJ-102AH** (C3096093): 5.5 × 2.0 mm, **5 A / 24 V** per CUI's datasheet, on KiCad's matching footprint. It replaced the DC-005-A200 (C720557) on 2026-11-25, whose own drawing rates it at only **0.5 A** (the JLC listing wrongly says 3 A). It takes 5.5 × 2.1 mm plugs. Its 3D model is generated (pcb/3dmodels).
-- **Buck inductor:** the datasheet's Table 2 recommends **3.9 µH** for the AP63203 at 3.3 V. 4.7 µH is fitted, which works (lower ripple, slightly slower transient). It's an optional swap for 1b.
+- **Buck inductor:** 6.8 µH fitted for the AP63200 at 500 kHz (datasheet Table 1).
 - Extended-part setup fees: about 15 unique extended parts (module, buck, ESD, connectors, inductor, LEDs).
 
 Off-board per bay: 2× NF-A12x15 PWM, 3× DS18B20 waterproof probes (Ø6 mm), 1 reed switch + magnet, a 12 V warm-white COB strip, and a barrel extension lead.
