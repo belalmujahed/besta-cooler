@@ -26,7 +26,7 @@ One board design, one board per bay. It controls exactly one Bestå compartment:
    (J1)          (F1)          (Q1)       (D1)     │
                                                    ├─► P-FET high-side (Q2) ─► FAN_12V ─► J2, J3 pin 2
                                                    │        ▲ NMOS (Q3) ◄── GPIO2 FAN_PWR_EN (pull-up: ON at reset)
- USB-C (J8) VBUS ─► Schottky (D2) ─────────────────┴─► AP63203 buck (U2) ─► +3V3 ─► ESP32-C3-WROOM-02 (U1)
+ USB-C (J8) VBUS ─► Schottky (D2) ─────────────────┴─► AP63200 buck (U2) ─► +3V3 ─► ESP32-C3-WROOM-02 (U1)
    D+/D- ─► USBLC6 ESD (U3) ─► GPIO19/18                                          │
                                                                                   ├─ GPIO3 ─► 2N7002 (Q4) ─► J2 PWM
                                                                                   ├─ GPIO4 ─► 2N7002 (Q5) ─► J3 PWM
@@ -73,7 +73,7 @@ This meets the "full speed on boot / fault" rule in hardware, before any firmwar
 
 **Input protection:** J1 barrel (5.5 × 2.1 or 2.5, **pending measurement**) → F1 PTC (2 A hold, BSMD1812-200-30V, C960026; raised from 1.5 A on 2026-11-28 for backlight headroom on the AVR board) → Q1 AO3401A in reverse-polarity configuration (drain to the input, source to the rail, gate to GND via 10k, 10 V zener gate–source clamp) → D1 SMAJ15A TVS → bulk 47 µF/25 V.
 
-**Buck (U2 AP63203WU-7, fixed 3.3 V, 2 A):** per the datasheet's typical application. CIN 2× 10 µF/25 V X7R 0805, BST 100 nF, L 4.7 µH (shielded, ≥2 A sat; confirm against the datasheet's 12 V→3.3 V table), COUT 2× 22 µF/10 V. Keep the SW node small and keep the ground return under the inductor solid.
+**Buck (U2 AP63200WU-7, adjustable, 500 kHz, 2 A):** swapped 2026-11-28 from the AP63203WU-7 (fixed 3.3 V), which JLC had 0 of. Same TSOT-23-6 pinout. FB divider R25 47k (top, from +3V3) / R26 15k (bottom) → 0.8 V × (1 + 47/15) = 3.31 V. L1 is now 6.8 µH (Sunlord SWPA5040S6R8MT, C36411, same footprint) per the datasheet's Table 1 for 3.3 V at 500 kHz. AP63200 keeps PFM at light load (the AP63201 is forced-PWM). CIN 2× 10 µF/25 V, BST 100 nF, COUT 2× 22 µF. Keep the SW node small and the ground return under the inductor solid.
 
 **Fan power switch:** Q2 AO3401A high-side (source = +12V_SW). Gate divider 10k (G–S) / 10k (G → Q3 drain) gives Vgs ≈ −6 V, inside AO3401A's ±12 V limit. Q3 2N7002 gate ← GPIO2 (100 Ω, 10k pull-up to 3V3). 10 µF on FAN_12V.
 

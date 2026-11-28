@@ -6832,7 +6832,7 @@
 				)
 			)
 		)
-		(property "Value" "AP63203WU-7"
+		(property "Value" "AP63200WU-7"
 			(at 49.53 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6875,7 +6875,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C780769"
+		(property "LCSC" "C2071868"
 			(at 49.53 85.09 0)
 			(effects
 				(font
@@ -6932,7 +6932,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uH 3A"
+		(property "Value" "6.8uH 2.5A"
 			(at 87.63 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6975,7 +6975,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C305174"
+		(property "LCSC" "C36411"
 			(at 85.09 85.09 0)
 			(effects
 				(font
@@ -7775,7 +7775,7 @@
 		)
 		(uuid "3c0fd38c-8a73-4692-b77d-184af5ca9ea6")
 	)
-	(label "+3V3"
+	(label "BUCK_FB"
 		(at 59.69 87.63000000000001 0)
 		(effects
 			(font
@@ -14449,147 +14449,403 @@
 		(at 54.61 149.86)
 		(uuid "166ea45f-e683-4e1b-ac18-8588f4f2031e")
 	)
-	  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 278.13 219.71 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "2d215f60-6692-4637-8f1d-218898b785b9")
-    (property "Reference" "J9"
-      (at 278.13 222.25 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 278.13 219.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d215f60-6692-4637-8f1d-218898b785b9")
+		(property "Reference" "J9"
+			(at 278.13 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "Value" "LED1 compartment (VH)"
-      (at 278.13 214.63 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+		(property "Value" "LED1 compartment (VH)"
+			(at 278.13 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "Footprint" "Connector_JST:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal"
-      (at 278.13 219.71 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal"
+			(at 278.13 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "Datasheet" ""
-      (at 278.13 219.71 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-      (at 278.13 219.71 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 278.13 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "LCSC" "C160355" (at 278.13 219.71 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (pin "1" (uuid "acff28fa-ae8b-4927-9ad3-cf45dd4e09c5"))
-    (pin "2" (uuid "48f6e8d6-1e6a-456a-8d72-6a4e2fcc9f17"))
-    (instances
-      (project "besta-controller"
-        (path "/ec6fb72c-cb23-4442-a330-4eaf2d8f26b8"
-          (reference "J9")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "Connector_Generic:Conn_01x02") (at 342.9 219.71 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "2f89063a-8455-40dd-a201-ebef066af27b")
-    (property "Reference" "J10"
-      (at 342.9 222.25 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+		(property "LCSC" "C160355"
+			(at 278.13 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "Value" "LED2 backlight (VH)"
-      (at 342.9 214.63 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "acff28fa-ae8b-4927-9ad3-cf45dd4e09c5")
+		)
+		(pin "2"
+			(uuid "48f6e8d6-1e6a-456a-8d72-6a4e2fcc9f17")
+		)
+		(instances
+			(project "besta-controller"
+				(path "/ec6fb72c-cb23-4442-a330-4eaf2d8f26b8"
+					(reference "J9")
+					(unit 1)
 				)
-    )
-    (property "Footprint" "Connector_JST:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal"
-      (at 342.9 219.71 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 342.9 219.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f89063a-8455-40dd-a201-ebef066af27b")
+		(property "Reference" "J10"
+			(at 342.9 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "Datasheet" ""
-      (at 342.9 219.71 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+		(property "Value" "LED2 backlight (VH)"
+			(at 342.9 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-      (at 342.9 219.71 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal"
+			(at 342.9 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
-    )
-    (property "LCSC" "C160355" (at 342.9 219.71 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (pin "1" (uuid "3ad95661-ca1f-46d3-bc1b-53868c53869e"))
-    (pin "2" (uuid "7b127c2b-8f88-4851-be43-df9717342a82"))
-    (instances
-      (project "besta-controller"
-        (path "/ec6fb72c-cb23-4442-a330-4eaf2d8f26b8"
-          (reference "J10")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (sheet_instances
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 342.9 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160355"
+			(at 342.9 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3ad95661-ca1f-46d3-bc1b-53868c53869e")
+		)
+		(pin "2"
+			(uuid "7b127c2b-8f88-4851-be43-df9717342a82")
+		)
+		(instances
+			(project "besta-controller"
+				(path "/ec6fb72c-cb23-4442-a330-4eaf2d8f26b8"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 45.72 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19f002ed-09cc-463b-9c8c-e3d9c2b450f9")
+		(property "Reference" "R25"
+			(at 47.752 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 45.72 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 43.942 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
+			(at 43.942 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 45.72 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6bf013e-802f-49a2-994d-4bab7f003f62")
+		)
+		(pin "2"
+			(uuid "29880c1c-262b-4d1d-b7e4-ab9df076d9e7")
+		)
+		(instances
+			(project "besta-controller"
+				(path "/ec6fb72c-cb23-4442-a330-4eaf2d8f26b8"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 55.88 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3394371-8cbc-45c0-be48-448c2af10335")
+		(property "Reference" "R26"
+			(at 57.912 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15k"
+			(at 55.88 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 54.102 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22809"
+			(at 54.102 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 55.88 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "beb5c7a9-0b3a-4f07-ab43-0cd8e8d7b129")
+		)
+		(pin "2"
+			(uuid "521bbc1c-da95-4389-a4f8-a852ef02e447")
+		)
+		(instances
+			(project "besta-controller"
+				(path "/ec6fb72c-cb23-4442-a330-4eaf2d8f26b8"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+3V3"
+		(at 45.72 99.06 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0e5d666-361f-4d8c-9c42-ec4f88cf5f04")
+	)
+	(label "BUCK_FB"
+		(at 45.72 106.68 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "65bd918f-3cac-4795-a15d-a434364dca6d")
+	)
+	(label "BUCK_FB"
+		(at 55.88 99.06 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "564f2de4-3003-4e45-9082-f375ca908382")
+	)
+	(label "GND"
+		(at 55.88 106.68 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9320abc3-914d-4133-be35-d1e940d9162b")
+	)
+	(sheet_instances
 		(path "/"
 			(page "1")
 		)
