@@ -7,7 +7,7 @@
 	(title_block
 		(title "Besta bay controller")
 		(date "2026-11-25")
-		(rev "A")
+		(rev "${REV}")
 		(comment 1 "ESP32-C3-WROOM-02, 2x PWM fan, 3x DS18B20, reed, 2x 12V LED")
 	)
 	(lib_symbols
@@ -5960,7 +5960,7 @@
 				)
 			)
 		)
-		(property "Value" "12V DC-005"
+		(property "Value" "12V PJ-102AH"
 			(at 30.48 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5970,7 +5970,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"
 			(at 31.75 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -6003,7 +6003,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C720557"
+		(property "LCSC" "C3096093"
 			(at 30.48 39.37 0)
 			(effects
 				(font
@@ -6051,7 +6051,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5A hold"
+		(property "Value" "2A hold"
 			(at 54.61 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,7 +6095,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32404"
+		(property "LCSC" "C960026"
 			(at 52.07 39.37 0)
 			(effects
 				(font
@@ -9289,7 +9289,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "220"
 			(at 162.56 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9332,7 +9332,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C22962"
 			(at 160.02 214.63 0)
 			(effects
 				(font
@@ -11119,7 +11119,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "besta:HC-2510-4AW_1x04_P2.54mm_Horizontal"
 			(at 284.48 85.344 0)
 			(hide yes)
 			(show_name no)
@@ -11575,7 +11575,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "besta:HC-2510-4AW_1x04_P2.54mm_Horizontal"
 			(at 284.48 129.794 0)
 			(hide yes)
 			(show_name no)

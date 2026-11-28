@@ -1,0 +1,7 @@
+# KiCad lock files, local history and scratch backups
+*.lck
+pcb/.history/
+pcb/out/route/*backup*
+pcb/out/route/rev-1a-pre-fanpin/
+pcb/out/route/pro-after-wipe.kicad_pro
+__pycache__/

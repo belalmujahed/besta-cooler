@@ -8,7 +8,7 @@ cad/        SolidCraft models + STL/STEP exports
   baffle/     under-unit recirculation baffle                     ⏳
   ps5-riser/  platform lifting the PS5 over its fans              ⏳
   controller-case/ printed enclosure, all connectors outside       ✅ v1
-pcb/        KiCad 10 project (controller, built 3×)  schematic ✅  layout ✅ (routed, DRC clean)
+pcb/        KiCad 10 project (controller, built 3×)  schematic ✅  layout ✅ (rev 1a, routed, DRC clean)
 firmware/   ESPHome: one YAML + per-bay substitutions             ⏳
 docs/       spec notes, pin map, BOM, measurements
 ```
@@ -30,7 +30,7 @@ Doors stay closed; no visible vents. Extra passive intake through a shadow gap a
 - PETG/ASA, matte black. Details in [cad/cassette/README.md](cad/cassette/README.md).
 
 ## Power
-Mean Well GST90A12 (12 V 6.67 A) → 1-to-4 barrel splitter → extension leads → PCB barrel jack on each board. The 4th output is spare, or feeds the backlight directly if it outgrows the board's MOSFET. 5.5 mm centre-positive; **2.1 vs 2.5 mm to be confirmed.** No daisy-chaining, no hub PCB.
+Mean Well GST90A12 (12 V 6.67 A) → 1-to-4 barrel splitter → extension leads → PCB barrel jack (CUI PJ-102AH, 5 A) on each board. The 4th output is spare, or feeds the backlight directly if it outgrows the board's MOSFET. 5.5 × 2.1 mm plugs (confirmed), centre-positive. No daisy-chaining, no hub PCB.
 
 ## Controller PCB (one design, ×3)
 - 5.5 mm barrel jack, PTC fuse, reverse-polarity protection, 12→3.3 V buck (AP63203).
@@ -48,6 +48,6 @@ Fan duty = max(curve(ΔT exhaust−intake), curve(exhaust absolute)): min at ΔT
 
 ## Open review notes
 - 2 oz copper isn't needed at <2 A per board, and it costs more at JLC; 1 oz suggested.
-- A ~3 A PTC is generous for <1.5 A of load; a ~1.5 A hold is suggested.
+- A ~3 A PTC is generous for <1.5 A of load; a ~1.5 A hold was suggested; 2 A hold is fitted (C960026) for backlight headroom in a warm cabinet.
 - Console USB ports must be set to **power off in standby** (Xbox: energy-saving mode; PS5: "Supply power to USB ports: Off"), otherwise VBUS sense can't see the console's state.
 - ESP32-C3 has no PCNT peripheral. ESPHome's `pulse_counter` falls back to interrupts, which is fine for fan tach.
