@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "Besta bay controller")
-		(date "2026-11-25")
+		(date "2026-12-14")
 		(rev "${REV}")
 	)
 	(layers
@@ -136,7 +136,7 @@
 			(outputdirectory "")
 		)
 	)
-	(property "REV" "1a")
+	(property "REV" "1b")
 	(footprint "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "0269585f-bff7-475d-a643-40167eb2d127")
@@ -20284,6 +20284,94 @@
 		(at 175 111.6 0)
 		(layer "F.SilkS")
 		(uuid "c2695df3-7538-4763-8029-e89e0620a616")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 123.38 146.3 90)
+		(layer "F.SilkS")
+		(uuid "47a7b0c1-d8c6-41a6-8fbb-795dfba05cb1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "12V"
+		(at 125.92 146.3 90)
+		(layer "F.SilkS")
+		(uuid "f850c7ef-5aa2-4a8b-ad8b-22eb9ce6f81a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "TAC"
+		(at 128.46 146.3 90)
+		(layer "F.SilkS")
+		(uuid "50bca7ba-5f9b-4502-87be-0dd162ddd34e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "PWM"
+		(at 131 146.3 90)
+		(layer "F.SilkS")
+		(uuid "86baef76-6870-4265-8dfd-503df9bd0f65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 136.38 146.3 90)
+		(layer "F.SilkS")
+		(uuid "ed0aecd1-1fd6-4b20-a1fc-8a57aeb3ec7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "12V"
+		(at 138.92 146.3 90)
+		(layer "F.SilkS")
+		(uuid "fc1f3e0d-8b82-45d4-8f52-a9227a41e9b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "TAC"
+		(at 141.46 146.3 90)
+		(layer "F.SilkS")
+		(uuid "79d31e96-2e40-492e-a422-b83d6837fa1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "PWM"
+		(at 144 146.3 90)
+		(layer "F.SilkS")
+		(uuid "0fb4bf43-9b19-4de5-b44b-88fef51350ca")
 		(effects
 			(font
 				(size 1 1)
