@@ -79,7 +79,7 @@ This meets the "full speed on boot / fault" rule in hardware, before any firmwar
 
 **Console sense J11:** 2-pin JST-XH side-entry (VBUS in, GND) from a USB cable plugged into the console.
 
-**Indicators:** a power LED on 3V3 (green) and the status LED on GPIO8 (blue).
+**Indicators:** a power LED on 3V3 (red, D4) and the status LED on GPIO8 (blue, D3).
 
 ## Board
 - 2-layer, **1 oz** (2 oz isn't needed: the worst case is ~3 A on the 12 V entry), solid GND pour on the bottom layer.

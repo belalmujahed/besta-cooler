@@ -1,0 +1,5 @@
+# ESPHome: Wi-Fi and API secrets, build output, local venv
+secrets.yaml
+.esphome/
+.venv/
+__pycache__/
