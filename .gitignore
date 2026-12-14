@@ -1,5 +1,12 @@
+# KiCad lock files, local history and scratch backups
+*.lck
+pcb/.history/
+pcb/out/route/*backup*
+pcb/out/route/rev-1a-pre-fanpin/
+pcb/out/route/pro-after-wipe.kicad_pro
+__pycache__/
+
 # ESPHome: Wi-Fi and API secrets, build output, local venv
 secrets.yaml
 .esphome/
 .venv/
-__pycache__/
